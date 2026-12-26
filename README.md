@@ -4,6 +4,10 @@
 
 qnxfetch displays a native QNX system snapshot in your terminal. Inspect memory, network interfaces, IPC waits and scheduling policies, or export a JSON report. The program runs once and exits.
 
+![qnxfetch showing QNX 8.0 system information in an x86_64 KVM guest](docs/images/qnxfetch.png)
+
+*Network addresses are hidden in this screenshot.*
+
 [User guide](docs/qnxfetch.md) · [Build](docs/BUILD.md) · [Install](docs/INSTALL.md) · [Dependency notices](NOTICE.md)
 
 ```sh
